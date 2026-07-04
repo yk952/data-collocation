@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>大学生阅读习惯调查问卷</title>
+</head>
+<body style="width:1000px;margin:0 auto;">
+    <h1 style="text-align:center;">大学生阅读习惯调查问卷</h1>
+    <p style="text-align:center;">尊敬的同学，您好！为了解当代大学生的阅读习惯，我们开展本次调查。问卷采用匿名方式，数据仅用于统计分析，感谢您的支持与配合！</p>
+
+    <form>
+        <!-- 个人基本信息 -->
+        <p>1. 您的姓名：<input type="text" name="name"></p>
+        <p>2. 您的学号：<input type="text" name="studentId"></p>
+        <p>3. 您所在的专业：<input type="text" name="major"></p>
+        
+        <!-- 单选题 -->
+        <p>4. 您的性别：</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="gender" value="male"> 男</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="gender" value="female"> 女</p>
+        
+        <p>5. 您所在的年级：</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="grade" value="freshman"> 大一</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="grade" value="sophomore"> 大二</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="grade" value="junior"> 大三</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="grade" value="senior"> 大四</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="grade" value="postgraduate"> 研究生及以上</p>
+        
+        <p>6. 您每周的阅读时长大约是：</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="weeklyTime" value="less1"> 少于1小时</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="weeklyTime" value="1-3"> 1-3小时</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="weeklyTime" value="3-5"> 3-5小时</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="weeklyTime" value="5-10"> 5-10小时</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="weeklyTime" value="more10"> 10小时以上</p>
+        
+        <p>7. 您平均每月阅读的书籍数量大约是：</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="monthlyBooks" value="less1"> 少于1本</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="monthlyBooks" value="1-2"> 1-2本</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="monthlyBooks" value="3-5"> 3-5本</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="monthlyBooks" value="more5"> 5本以上</p>
+        
+        <p>8. 您每次阅读通常持续多长时间？</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="eachTime" value="less30"> 少于30分钟</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="eachTime" value="30-60"> 30-60分钟</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="eachTime" value="60-120"> 60-120分钟</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="eachTime" value="more120"> 120分钟以上</p>
+        
+        <p>9. 您是否有做阅读笔记的习惯？</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="note" value="always"> 总是</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="note" value="often"> 经常</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="note" value="sometimes"> 偶尔</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="note" value="never"> 从不</p>
+        
+        <p>10. 您更偏好纸质书还是电子书？</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="bookType" value="paper"> 纸质书</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="bookType" value="electronic"> 电子书</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="bookType" value="both"> 两者差不多，看情况</p>
+        
+        <p>11. 您每年在购买书籍上的花费大约是：</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="cost" value="less100"> 少于100元</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="cost" value="100-300"> 100-300元</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="cost" value="300-500"> 300-500元</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="cost" value="500-1000"> 500-1000元</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="cost" value="more1000"> 1000元以上</p>
+        
+        <p>12. 您是否参加过读书俱乐部或相关阅读活动？</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="club" value="yesOften"> 是，经常参加</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="club" value="yesSometimes"> 是，偶尔参加</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="club" value="no"> 否，未参加过</p>
+        
+        <p>13. 您对学校图书馆的书籍资源满意度如何？</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="libSatisfaction" value="verySatisfied"> 非常满意</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="libSatisfaction" value="satisfied"> 满意</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="libSatisfaction" value="general"> 一般</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="libSatisfaction" value="dissatisfied"> 不满意</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="radio" name="libSatisfaction" value="veryDissatisfied"> 非常不满意</p>
+        
+        <!-- 多选题 -->
+        <p>14. 您主要阅读的书籍类型有（可多选）：</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="checkbox" name="bookGenre" value="literature"> 文学小说</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="checkbox" name="bookGenre" value="science"> 科普读物</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="checkbox" name="bookGenre" value="history"> 历史传记</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="checkbox" name="bookGenre" value="philosophy"> 哲学心理</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="checkbox" name="bookGenre" value="professional"> 专业教材</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="checkbox" name="bookGenre" value="business"> 商业管理</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="checkbox" name="bookGenre" value="art"> 艺术设计</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="checkbox" name="bookGenre" value="other"> 其他（请注明：<input type="text" name="otherGenre">）</p>
+        
+        <p>15. 您常用的阅读设备有（可多选）：</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="checkbox" name="device" value="phone"> 手机</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="checkbox" name="device" value="pad"> 平板电脑</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="checkbox" name="device" value="eReader"> 电子阅读器（如Kindle）</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="checkbox" name="device" value="computer"> 电脑</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="checkbox" name="device" value="paper"> 纸质书籍</p>
+        
+        <p>16. 您的阅读目的主要是（可多选）：</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="checkbox" name="purpose" value="study"> 辅助学业/专业学习</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="checkbox" name="purpose" value="interest"> 兴趣爱好</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="checkbox" name="purpose" value="relax"> 放松心情</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="checkbox" name="purpose" value="knowledge"> 增长知识</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="checkbox" name="purpose" value="skill"> 提升技能</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="checkbox" name="purpose" value="social"> 社交需求（如与他人讨论）</p>
+        
+        <p>17. 您通常在什么时间段阅读（可多选）：</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="checkbox" name="time" value="morning"> 早晨（6:00-9:00）</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="checkbox" name="time" value="forenoon"> 上午（9:00-12:00）</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="checkbox" name="time" value="afternoon"> 下午（14:00-17:00）</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="checkbox" name="time" value="evening"> 晚上（19:00-22:00）</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="checkbox" name="time" value="night"> 深夜（22:00之后）</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="checkbox" name="time" value="break"> 课间/休息时间</p>
+        
+        <p>18. 您获取书籍的主要渠道有（可多选）：</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="checkbox" name="channel" value="library"> 学校图书馆</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="checkbox" name="channel" value="buy"> 自行购买（线上/线下）</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="checkbox" name="channel" value="borrow"> 向他人借阅</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="checkbox" name="channel" value="online"> 在线阅读平台（如微信读书）</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="checkbox" name="channel" value="download"> 下载电子书资源</p>
+        
+        <p>19. 影响您阅读的主要因素有（可多选）：</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="checkbox" name="factor" value="time"> 时间不足</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="checkbox" name="factor" value="interest"> 缺乏兴趣</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="checkbox" name="factor" value="distraction"> 易被手机等干扰</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="checkbox" name="factor" value="resource"> 找不到合适的书籍</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="checkbox" name="factor" value="energy"> 精力不足</p>
+        <p>&nbsp;&nbsp;&nbsp;<input type="checkbox" name="factor" value="otherFactor"> 其他（请注明：<input type="text" name="otherFactor">）</p>
+        
+        <!-- 单行文本 -->
+        <p>20. 您最近读完的一本书是：<input type="text" name="recentBook"></p>
+        
+        <!-- 多行文本 -->
+        <p>21. 关于大学生阅读习惯，您有其他建议或想法吗？</p>
+        <p>&nbsp;&nbsp;&nbsp;<textarea name="suggestion" rows="5" cols="80"></textarea></p>
+        
+        <!-- 提交按钮 -->
+        <p style="text-align:center;"><input type="submit" value="提交问卷"></p>
+    </form>
+</body>
+</html>

@@ -1,0 +1,120 @@
+body{
+    background-color: #f4f4f4;
+    color: #555;
+
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 16px;
+    font-weight: normal;
+    line-height: 1.5em;
+}
+
+.box1{
+    background-color: wheat;
+    color: blueviolet;
+    border: white 2px solid;
+    border-top: brown 2px double;
+    border-radius: 35px;
+
+    padding:10px;
+    padding-top: 8px;
+
+    margin: 20px;
+    margin-top: 40px;
+}
+
+.box1 h1{
+    font: normal 16px Arial, Helvetica, sans-serif;
+    font-style: italic;
+    text-decoration: underline;
+    text-transform:uppercase;
+    letter-spacing: 1em;
+    word-spacing: 2em;
+}
+
+.special{
+    list-style-image: url('../download.jpg');
+}
+.container{
+    width: 70%;
+    margin: auto;
+}
+
+button{
+    background-color: black;
+    color: #f4f4f4;
+
+}
+
+button:hover{
+    background-color: red;
+
+}
+
+button:active{
+    background-color: blue;
+}
+
+a{
+    background-color: greenyellow;
+    color: black;
+}
+
+a:hover{
+    color: blue;
+}
+
+a:visited{
+    color: aquamarine;
+}
+
+#tire{
+    background-color: aquamarine;
+    float: left;
+    width: 70%;
+    border: 1px white solid;
+    box-sizing: border-box;
+}
+
+#mc{
+    background-color: aqua;
+    float: right;
+    width: 30%;
+    border: 1px white solid;
+    box-sizing: border-box;
+}
+
+.classes{
+    background-color: blueviolet;
+    float: left;
+    width: 33.3%;
+    border: 1px white solid;
+    box-sizing: border-box;
+}
+
+.positionbox{
+    background-color: blue;
+    width: 500px;
+    height: 500px;
+    position: relative;
+    border: red solid 2px;
+    margin: 200px;
+}
+
+.positionbox h1{
+    position: absolute;
+    top: 50px;
+}
+
+.positionbox h2{
+    position: absolute;
+}
+
+#znm{
+    position: fixed;
+    bottom: 0;
+    right: 0;
+}
+
+.clearerbox{
+    clear: both;
+}
